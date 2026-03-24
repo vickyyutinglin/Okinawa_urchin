@@ -23,7 +23,8 @@ Sea urchins are key herbivores in coral reef ecosystems. In many coral reefs, la
 	+ First author & corresponding author 
 		+ Name: Dr. Yuting Vicky Lin
 		+ Institution: Sesoko Marine Research Station, Tropical Biosphere Research Center, University of the Ryukyus, Okinawa 905-0227, Japan 
-
+        + Email: vicky.linyuting@gmail.com
+          
 	+ Second author
 		+ Name: Dr. Tanya Singh
 		+ Institution: Sesoko Marine Research Station, Tropical Biosphere Research Center, University of the Ryukyus, Okinawa 905-0227, Japan 
