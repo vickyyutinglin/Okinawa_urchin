@@ -1,4 +1,4 @@
-# Data from: Widespread scarcity of large herbivorous sea urchins on Okinawan reefs: implications for coral reef resilience
+# Data from: Widespread scarcity of large herbivorous sea urchins on Okinawan reefs
 
 This is a repository for re-generating the analytical framework in Lin et al. (submitted to Regional Studies in Marine Science)
 
