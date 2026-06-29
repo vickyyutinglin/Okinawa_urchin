@@ -1,14 +1,14 @@
 # Data from: Widespread scarcity of large herbivorous sea urchins on Okinawan reefs
 
-This is a repository for re-generating the analytical framework in Lin et al. (submitted to Regional Studies in Marine Science)
+This is a repository for re-generating the analytical framework in Lin et al. (submitted to XXX)
 
 ---
 
 This README.md was generated on 2026-03-24 by Yuting Vicky Lin (vicky.linyuting@gmail.com). 
 
-Data and script to replicate analyses in Lin et al. (submitted to Regional Studies in Marine Science). 
+Data and script to replicate analyses in Lin et al. (submitted to XXX). 
 
-Lin YV, Singh T, Kimura LY, Gomez R, Nakamura T, Nozawa Y (submitted to Regional Studies in Marine Science) Widespread scarcity of large herbivorous sea urchins on Okinawan reefs: implications for coral reef resilience
+Lin YV, Singh T, Kimura LY, Gomez R, Nakamura T, Nozawa Y (submitted to XXX) Widespread scarcity of large herbivorous sea urchins on Okinawan reefs: implications for coral reef resilience
 
 A study from Prof. Yoko Nozawa Lab, Sesoko Marine Research Station, Tropical Biosphere Research Center, University of the Ryukyus, JAPAN
 
@@ -55,7 +55,7 @@ Sea urchins are key herbivores in coral reef ecosystems. In many coral reefs, la
 
 5. **Recommended citation for this manuscript**:
 
-Lin YV, Singh T, Kimura LY, Gomez R, Nakamura T, Nozawa Y (submitted to Regional Studies in Marine Science) Widespread scarcity of large herbivorous sea urchins on Okinawan reefs: implications for coral reef resilience
+Lin YV, Singh T, Kimura LY, Gomez R, Nakamura T, Nozawa Y (submitted to XXX) Widespread scarcity of large herbivorous sea urchins on Okinawan reefs: implications for coral reef resilience
 
 [Data and R script are also available through the GitHub repository XXX in order to replicate our analyses]
 
