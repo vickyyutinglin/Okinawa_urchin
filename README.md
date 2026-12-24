@@ -1,6 +1,6 @@
 # Data from: Widespread scarcity of large herbivorous sea urchins on Okinawan reefs
 
-This is a repository for re-generating the analytical framework in Lin et al. (submitted to XXX)
+This is a repository for re-generating the analytical framework in Lin et al. (submitted to Marine Biodiversity)
 
 ---
 
