@@ -6,9 +6,9 @@ This is a repository for re-generating the analytical framework in Lin et al. (s
 
 This README.md was generated on 2026-03-24 by Yuting Vicky Lin (vicky.linyuting@gmail.com). 
 
-Data and script to replicate analyses in Lin et al. (submitted to XXX). 
+Data and script to replicate analyses in Lin et al. (submitted to Marine Biodiversity). 
 
-Lin YV, Singh T, Kimura LY, Gomez R, Nakamura T, Nozawa Y (submitted to XXX) Widespread scarcity of large herbivorous sea urchins on Okinawan reefs: implications for coral reef resilience
+Lin YV, Singh T, Kimura LY, Gomez R, Nakamura T, Nozawa Y (submitted to Marine Biodiversity) Widespread scarcity of large herbivorous sea urchins on Okinawan reefs
 
 A study from Prof. Yoko Nozawa Lab, Sesoko Marine Research Station, Tropical Biosphere Research Center, University of the Ryukyus, JAPAN
 
@@ -22,7 +22,8 @@ Sea urchins are key herbivores in coral reef ecosystems. In many coral reefs, la
 
 	+ First author & corresponding author 
 		+ Name: Dr. Yuting Vicky Lin
-		+ Institution: Sesoko Marine Research Station, Tropical Biosphere Research Center, University of the Ryukyus, Okinawa 905-0227, Japan 
+		+ Institution: Sesoko Marine Research Station, Tropical Biosphere Research Center, University of the Ryukyus, Okinawa 905-0227, Japan
+		               Department of Oceanography, National Sun Yat-sen University, Kaohsiung, 80424, Taiwan
         + Email: vicky.linyuting@gmail.com
           
 	+ Second author
@@ -55,9 +56,9 @@ Sea urchins are key herbivores in coral reef ecosystems. In many coral reefs, la
 
 5. **Recommended citation for this manuscript**:
 
-Lin YV, Singh T, Kimura LY, Gomez R, Nakamura T, Nozawa Y (submitted to XXX) Widespread scarcity of large herbivorous sea urchins on Okinawan reefs: implications for coral reef resilience
+Lin YV, Singh T, Kimura LY, Gomez R, Nakamura T, Nozawa Y (submitted to Marine Biodiversity) Widespread scarcity of large herbivorous sea urchins on Okinawan reefs
 
-[Data and R script are also available through the GitHub repository XXX in order to replicate our analyses]
+[Data and R script are also available through the GitHub repository in order to replicate our analyses]
 
 
 ## DESCRIPTION OF THE DATA AND FILE STRUCTURE
@@ -66,7 +67,7 @@ Lin YV, Singh T, Kimura LY, Gomez R, Nakamura T, Nozawa Y (submitted to XXX) Wid
 
 1. **Description of dataset**
 
-   These data were used to analyze the sea urchin community and their benthic habitat association in Okinawa Island, Japan
+   These data were used to analyze the sea urchin communities and their benthic habitat association in Okinawa Island, Japan
 
 2. **File List**
 
@@ -247,7 +248,7 @@ This file contains the annotated point data of 94 benthic groups derived from Co
 5.  Descriptions
 This file contains the functional groups, which are the 94 benthic groups assigned to.
 
-##### **Linetal_geoBoundaries-JPN-ADM0.shp, .dbf, .prj, .shx**
+##### **geoBoundaries-JPN-ADM0.geojson**
 
 1.  Geometry type: MULTIPOLYGON
 2.  Spatial boundary: latitude - 24.04562 to 45.55724; longitude - 122.9339 to 153.9867
@@ -255,4 +256,4 @@ This file contains the functional groups, which are the 94 benthic groups assign
     None
 4.  Spatial reference: WGS 84
 5.  Descriptions
-This shapefile contains spatial polygons within the specified spatial boundary, which is used for generating the map of our 21 sampling sites in Okinawa Island, Japan.
+This file contains spatial polygons within the specified spatial boundary, which is used for generating the map of our 21 sampling sites in Okinawa Island, Japan.
